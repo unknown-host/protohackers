@@ -1,0 +1,13 @@
+# Elixir / Mix
+_build/
+deps/
+*.beam
+
+# Editor / Language Server
+.elixir_ls/
+.elixir-tools/
+.expert/
+.vscode/
+
+# OS
+.DS_Store
